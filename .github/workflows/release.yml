@@ -28,7 +28,7 @@ jobs:
             11.0.x
 
       - name: Pack
-        run: dotnet pack ./AuralizeBlazor/AuralizeBlazor.csproj --configuration Release --output artifacts
+        run: dotnet pack ./AuralizeBlazor/AuralizeBlazor.csproj --configuration Release --output artifacts -p:GeneratePackageOnBuild=false
 
       # the key this returns lives for one hour and the OIDC token behind it can only be
       # traded once, so this step has to stay directly in front of the push
