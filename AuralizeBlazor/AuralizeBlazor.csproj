@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <Authors>Florian Gilde</Authors>
     <PackageIconUrl />
     <RepositoryUrl>https://github.com/fgilde/AuralizeBlazor</RepositoryUrl>
@@ -11,10 +11,10 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageIcon>Logo.png</PackageIcon>
-    <Version>3.0.7</Version>
+    <Version>3.0.8</Version>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
-    <AssemblyVersion>3.0.7</AssemblyVersion>
+    <AssemblyVersion>3.0.8</AssemblyVersion>
   </PropertyGroup>
 
   <ItemGroup>
